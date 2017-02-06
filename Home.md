@@ -1,0 +1,1 @@
+Welcome to the filesort wiki! Filesort is command line application used to sort text files into ascending or descending order. You can use the default white space for breaks or specify the number of characters to read in at a time.
